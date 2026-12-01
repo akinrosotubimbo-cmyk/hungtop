@@ -1,0 +1,365 @@
+
+/* =========================================
+   LANDING PAGE
+========================================= */
+
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  overflow-x: hidden;
+
+  background-image: url("/images/background.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: #fff;
+}
+
+/* DARK BACKGROUND OVERLAY */
+
+.background-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background: rgba(0, 0, 0, 0.48);
+  backdrop-filter: brightness(0.85);
+  pointer-events: none;
+}
+
+/* MAIN CONTAINER */
+
+.login-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* BRAND LOGO */
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: -2.5px;
+  margin-bottom: 28px;
+  color: white;
+}
+
+.brand-symbol {
+  font-size: 35px;
+  color: white;
+}
+
+/* TAGLINE */
+
+.tagline {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.tagline h1 {
+  font-size: 29px;
+  font-weight: 750;
+  margin: 0;
+  color: white;
+}
+
+/* FORM */
+
+.login-container form {
+  width: 100%;
+}
+
+/* INPUT FIELDS */
+
+.input-wrapper {
+  width: 100%;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 0 24px;
+  margin-bottom: 14px;
+
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.23);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  transition: background 0.2s, border 0.2s;
+}
+
+.input-wrapper:focus-within {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.input-wrapper svg {
+  flex-shrink: 0;
+  color: white;
+}
+
+.input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+
+  color: white;
+  font-size: 23px;
+  font-family: inherit;
+}
+
+.input-wrapper input::placeholder {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* PASSWORD TOGGLE */
+
+.password-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* FORGOT PASSWORD */
+
+.forgot-password {
+  display: flex;
+  justify-content: flex-end;
+  margin: 27px 0 32px;
+}
+
+.forgot-password a {
+  font-size: 20px;
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* LOGIN BUTTON */
+
+.login-button {
+  width: 100%;
+  height: 76px;
+  border: none;
+  border-radius: 50px;
+
+  background: #405d86;
+  color: white;
+
+  font-size: 26px;
+  font-weight: 700;
+  font-family: inherit;
+
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.login-button:hover {
+  background: #5275a4;
+  transform: translateY(-2px);
+}
+
+/* LOGIN MESSAGE */
+
+.login-error {
+  color: #ffb2b2;
+  font-size: 15px;
+  margin-top: 13px;
+}
+
+/* SIGNUP */
+
+.signup-text {
+  font-size: 20px;
+  margin: 32px 0;
+  color: white;
+}
+
+.signup-text a {
+  color: white;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* SEPARATOR */
+
+.separator {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 30px 0;
+  font-size: 19px;
+  color: white;
+}
+
+.separator span {
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+/* ANONYMOUS BUTTON */
+
+.anonymous-button {
+  width: 100%;
+  min-height: 68px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+
+  border-radius: 50px;
+  background: #102039;
+  color: white;
+
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: background 0.2s;
+}
+
+.anonymous-button:hover {
+  background: #1d3557;
+}
+
+/* ABOUT LINK */
+
+.about-link {
+  display: inline-block;
+  margin: 47px 0 32px;
+
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* TERMS */
+
+.terms {
+  max-width: 480px;
+  margin: 0 auto;
+
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+  .landing-page {
+    align-items: flex-start;
+    padding: 65px 25px 35px;
+    background-position: 52% center;
+  }
+
+  .background-overlay {
+    background: rgba(0, 0, 0, 0.53);
+  }
+
+  .login-container {
+    max-width: 500px;
+    padding: 20px 0;
+  }
+
+  .brand-logo {
+    font-size: 42px;
+    margin-bottom: 27px;
+  }
+
+  .tagline h1 {
+    font-size: 27px;
+  }
+
+  .input-wrapper {
+    height: 66px;
+    padding: 0 20px;
+  }
+
+  .input-wrapper input {
+    font-size: 21px;
+  }
+
+  .forgot-password a {
+    font-size: 18px;
+  }
+
+  .login-button {
+    height: 72px;
+    font-size: 24px;
+  }
+
+  .signup-text {
+    font-size: 18px;
+  }
+
+  .anonymous-button {
+    min-height: 66px;
+    font-size: 20px;
+  }
+
+  .about-link {
+    font-size: 20px;
+  }
+
+  .terms {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 380px) {
+  .landing-page {
+    padding: 40px 18px 25px;
+  }
+
+  .brand-logo {
+    font-size: 36px;
+  }
+
+  .tagline h1 {
+    font-size: 23px;
+  }
+
+  .terms {
+    font-size: 14px;
+  }
+}
