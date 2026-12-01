@@ -102,7 +102,7 @@ export default function LandingPage() {
           </div>
 
             <div className="forgot-password">
-            <a href="https://sniffies.com">Forgot your password?</a>
+            <a href="/">Forgot your password?</a>
           </div>
 
         
