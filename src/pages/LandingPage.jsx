@@ -132,7 +132,7 @@ export default function LandingPage() {
         </a>
 
         <a
-          href="https://sniffies.com"
+          href="/"
           className="about-link"
         >
           About Sniffies
