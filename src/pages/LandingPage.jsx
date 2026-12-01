@@ -125,7 +125,7 @@ export default function LandingPage() {
         </div>
 
         <a
-          hrecomf="/"
+          href="/"
           className="anonymous-button"
         >
           use anonymously
